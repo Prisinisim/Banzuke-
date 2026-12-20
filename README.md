@@ -28,6 +28,7 @@ From this folder run `python3 -m http.server 8000`, then open http://localhost:8
 
 ## Screenshots
 ![Title](screens/01_title.png)
+![Intro](screens/02_intro.png)
 ![Locker room](screens/03_locker.png)
 ![Strike](screens/06_ring.png)
 ![Foxfire](screens/07_combo.png)
