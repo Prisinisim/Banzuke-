@@ -22,6 +22,7 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 - A full sound pack: 20 original songs (a theme for each league, the shop, training, street fights, the harbor race, story scenes, tense moments, rival bouts, the Gray Admiral, the Masked Kite, the title fight and both kinds of ending), new win, loss and champion tunes, and over 100 sound effects. Each type has its own hit sound, each of the 24 spirits has its own cry, characters make little talking sounds as their lines appear, and a clean arrow combo plays a short tune.
 - Sound menu with music and sound volume. The music pauses when you switch tabs or leave the browser, and comes back when you return.
 - Saves after every bout and event.
+- Chapters: once you've finished the game, pick CHAPTERS on the title screen to jump back to any bout of the main climb, or any chapter of a follow-up story, that you've reached. You start with the stats, items and choices you had when you last got there, so you can replay a story from any point and try other choices.
 
 ## Part Two: five follow-up stories
 Each of the five endings opens its own follow-up story. Reach an ending and its story appears under PART TWO on the title screen. Each story has its own save, its own choices, its own endings and its own branch on the story chart, and it remembers the choices you made in the main climb.
@@ -75,6 +76,8 @@ From this folder run `python3 -m http.server 8000`, then open http://localhost:8
 ![Part Two: a snow hare fight](screens/31_winter_fight.png)
 ![Part Two: North Wind](screens/32_north_wind.png)
 ![Part Two: Exile ending](screens/33_exile_end.png)
+![Chapters on the title screen](screens/34_chapters_title.png)
+![Jump back to a chapter](screens/35_chapters.png)
 
 ## Credits
 Game design, art, music and code: Prisinisim
