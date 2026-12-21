@@ -17,6 +17,7 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 - A guided practice bout with the straw dummy Wara that teaches guarding, perfect guards and dodging the attacks you can't block. Pick Practice in the menu any time.
 - Timed battles: press A as the ring closes on a strike, enter arrow combos, mash A to charge and heal, press A just before a hit lands to guard, and press B to dodge attacks marked with a red "!".
 - The crowd's Hype meter unlocks the Foxfire Rush finisher, and each handler's crowd request pays bonus gold.
+- A full sound pack: 19 original songs (a theme for each league, the shop, training, street fights, story scenes, tense moments, rival bouts, the Gray Admiral, the Masked Kite, the title fight and both kinds of ending), new win, loss and champion tunes, and over 100 sound effects. Each type has its own hit sound, each of the 24 spirits has its own cry, characters make little talking sounds as their lines appear, and a clean arrow combo plays a short tune.
 - Sound menu with music and sound volume. The music pauses when you switch tabs or leave the browser, and comes back when you return.
 - Saves after every bout and event.
 
