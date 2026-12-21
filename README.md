@@ -40,23 +40,41 @@ The follow-ups add 15 new spirits, 15 new characters and weather (snow, rain, as
 - B: X, Backspace, K or Esc
 - On a phone or tablet, on-screen buttons appear.
 
-## Play it on GitHub Pages
-1. Make a new public repository, for example `banzuke`.
-2. Upload everything inside `site/` (or unzip `banzuke-site.zip`) to the top of the repository.
-3. In the repository, go to Settings > Pages, choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
-4. The game will be at `https://<your-username>.github.io/banzuke/`.
+## Play it
+https://prisinisim.github.io/Banzuke-/
 
-The build is single-threaded, so it runs on GitHub Pages with no extra setup.
+It runs in the browser on a computer, phone or tablet.
 
 ## Play it on your computer
-From the `site/` folder run `python3 -m http.server 8000`, then open http://localhost:8000. Opening index.html straight from the file doesn't work in browsers.
+From this folder run `python3 -m http.server 8000`, then open http://localhost:8000. Opening index.html straight from the file doesn't work in browsers.
 
-## Project layout
-- `godot/` Godot project (open `project.godot` in Godot 4.3)
-- `tools/` Python scripts that draw all the pixel art (`python3 tools/build.py`) and make the sound pack (`python3 tools/audio/sfx.py` and `python3 tools/audio/render_music.py`)
-- `site/` browser build
-- `screens/` screenshots
-- `PLAN.md` game plan and arena ladder design
+## Screenshots
+![Title](screens/01_title.png)
+![Story](screens/02_story.png)
+![Locker room](screens/03_locker.png)
+![The three leagues](screens/04_ladder.png)
+![Grand League](screens/28_grand.png)
+![Story event](screens/13_event.png)
+![A choice that comes back later](screens/25_memo.png)
+![Meanwhile: play as the Masked Kite](screens/26_meanwhile.png)
+![Fighting as Hayate](screens/27_guest.png)
+![Street fight](screens/14_side.png)
+![Scroll shop](screens/17_shop.png)
+![Strong hit](screens/23_strong.png)
+![Guard](screens/10_guard.png)
+![Dodge](screens/20_dodge.png)
+![Type chart](screens/16_chart.png)
+![Sound menu](screens/15_sound.png)
+![Major League](screens/21_major.png)
+![Win](screens/11_win.png)
+![An ending](screens/22_ending.png)
+![Your choices](screens/12_end.png)
+![Story chart](screens/29_story_chart.png)
+![Phone](screens/phone_portrait.png)
+![Part Two: The Long Winter](screens/30_long_winter.png)
+![Part Two: a snow hare fight](screens/31_winter_fight.png)
+![Part Two: North Wind](screens/32_north_wind.png)
+![Part Two: Exile ending](screens/33_exile_end.png)
 
 ## Credits
 Game design, art, music and code: Prisinisim
