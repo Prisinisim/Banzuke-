@@ -23,43 +23,40 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 - Sound menu with music and sound volume. The music pauses when you switch tabs or leave the browser, and comes back when you return.
 - Saves after every bout and event.
 
+## Part Two: five follow-up stories
+Each of the five endings opens its own follow-up story. Reach an ending and its story appears under PART TWO on the title screen. Each story has its own save, its own choices, its own endings and its own branch on the story chart, and it remembers the choices you made in the main climb.
+
+- **The Long Winter** (after The Warning): Beniga is fading. Play as Ayame and cross the snowbound islands to find out who brewed the tonic, with snow hares, a bear cub and a frost moth in the way. 5 endings.
+- **North Wind** (after The True Rival): follow Ayame north to a league on a frozen lake, run by a man who never shows his face.
+- **Exile** (after The Clean Sweep): booed out of Hotaru, Ayame and Beniga fight in a rainy pit to win their name back.
+- **Ash** (after The Hollow Crown): years later, a kid with Beniga's hatchling comes for your title and the truth.
+- **Thrown** (after Vex's Champion): Vex collects. Lose on purpose, fall down the ladder and help the Masked Kite sink the Red Dust.
+
+The follow-ups add 15 new spirits, 15 new characters and weather (snow, rain, ash, embers and petals).
+
 ## Controls
 - Move: arrow keys or WASD
 - A: Z, Space, J or Enter
 - B: X, Backspace, K or Esc
 - On a phone or tablet, on-screen buttons appear.
 
-## Play it
-https://prisinisim.github.io/Banzuke-/
+## Play it on GitHub Pages
+1. Make a new public repository, for example `banzuke`.
+2. Upload everything inside `site/` (or unzip `banzuke-site.zip`) to the top of the repository.
+3. In the repository, go to Settings > Pages, choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
+4. The game will be at `https://<your-username>.github.io/banzuke/`.
 
-It runs in the browser on a computer, phone or tablet.
+The build is single-threaded, so it runs on GitHub Pages with no extra setup.
 
 ## Play it on your computer
-From this folder run `python3 -m http.server 8000`, then open http://localhost:8000. Opening index.html straight from the file doesn't work in browsers.
+From the `site/` folder run `python3 -m http.server 8000`, then open http://localhost:8000. Opening index.html straight from the file doesn't work in browsers.
 
-## Screenshots
-![Title](screens/01_title.png)
-![Story](screens/02_story.png)
-![Locker room](screens/03_locker.png)
-![The three leagues](screens/04_ladder.png)
-![Grand League](screens/28_grand.png)
-![Story event](screens/13_event.png)
-![A choice that comes back later](screens/25_memo.png)
-![Meanwhile: play as the Masked Kite](screens/26_meanwhile.png)
-![Fighting as Hayate](screens/27_guest.png)
-![Street fight](screens/14_side.png)
-![Scroll shop](screens/17_shop.png)
-![Strong hit](screens/23_strong.png)
-![Guard](screens/10_guard.png)
-![Dodge](screens/20_dodge.png)
-![Type chart](screens/16_chart.png)
-![Sound menu](screens/15_sound.png)
-![Major League](screens/21_major.png)
-![Win](screens/11_win.png)
-![An ending](screens/22_ending.png)
-![Your choices](screens/12_end.png)
-![Story chart](screens/29_story_chart.png)
-![Phone](screens/phone_portrait.png)
+## Project layout
+- `godot/` Godot project (open `project.godot` in Godot 4.3)
+- `tools/` Python scripts that draw all the pixel art (`python3 tools/build.py`) and make the sound pack (`python3 tools/audio/sfx.py` and `python3 tools/audio/render_music.py`)
+- `site/` browser build
+- `screens/` screenshots
+- `PLAN.md` game plan and arena ladder design
 
 ## Credits
 Game design, art, music and code: Prisinisim
