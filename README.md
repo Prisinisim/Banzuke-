@@ -6,7 +6,7 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 
 ## What's in the game
 - A story climb up the whole Lantern League: 24 ranked bouts across three leagues (the Minor League, the Major League barge and the Grand League), then a title fight with the champion Ayame and her moth Beniga. 9 new fighters join the ladder, including a mole, an octopus, a crab, a panda and a pufferfish. Story scenes open each league.
-- Between bouts, over 20 story events with choices: strangers who help or try to sabotage you, rival handlers who can become friends, street fights, a harbor race and a few traps. Your choices change your gold, items, stats and the next bout.
+- Between bouts, over 20 story events with choices: strangers who help or try to sabotage you, rival handlers who can become friends, street fights, a drivable harbor cart race and a few traps. Your choices change your gold, items, stats and the next bout.
 - Choices that matter, and not always the way you expect. Kind choices can backfire, shady ones can pay off, and some people lie to you. The results often land many bouts later: a free gift turns out to be poison, a peddler you paid saves you on the bridge, a threat that scares a friend turns out to be a bluff, and someone you trusted has been running the Gray Sails all along.
 - "Meanwhile..." scenes where you play as someone else: sneak onto Vex's ship as the Masked Kite and his storm hawk, or spar as the champion Ayame to find out what her sponsors are feeding her moth.
 - A hard choice the night before the title fight, and 5 endings depending on how you climbed. The end screen shows the choices you made.
@@ -17,7 +17,8 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 - A guided practice bout with the straw dummy Wara that teaches guarding, perfect guards and dodging the attacks you can't block. Pick Practice in the menu any time.
 - Timed battles: press A as the ring closes on a strike, enter arrow combos, mash A to charge and heal, press A just before a hit lands to guard, and press B to dodge attacks marked with a red "!".
 - The crowd's Hype meter unlocks the Foxfire Rush finisher, and each handler's crowd request pays bonus gold.
-- A full sound pack: 19 original songs (a theme for each league, the shop, training, street fights, story scenes, tense moments, rival bouts, the Gray Admiral, the Masked Kite, the title fight and both kinds of ending), new win, loss and champion tunes, and over 100 sound effects. Each type has its own hit sound, each of the 24 spirits has its own cry, characters make little talking sounds as their lines appear, and a clean arrow combo plays a short tune.
+- The Lantern Race: a 3D-style harbor track you drive in a festival cart against Mochi. Steer with left and right, dodge crates and puddles, stay out of the water, and grab lanterns to boost with A.
+- A full sound pack: 20 original songs (a theme for each league, the shop, training, street fights, the harbor race, story scenes, tense moments, rival bouts, the Gray Admiral, the Masked Kite, the title fight and both kinds of ending), new win, loss and champion tunes, and over 100 sound effects. Each type has its own hit sound, each of the 24 spirits has its own cry, characters make little talking sounds as their lines appear, and a clean arrow combo plays a short tune.
 - Sound menu with music and sound volume. The music pauses when you switch tabs or leave the browser, and comes back when you return.
 - Saves after every bout and event.
 
