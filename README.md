@@ -46,6 +46,11 @@ https://prisinisim.github.io/Banzuke-/
 
 It runs in the browser on a computer, phone or tablet.
 
+### Try the new look
+https://prisinisim.github.io/Banzuke-/spirit-light/
+
+A test version with everything redrawn in the Spirit light look, a face maker, eight skins for Homura to unlock and loading screens. It shares its saves with the game above. Play with keyboard, mouse or touch. Font licences are in `spirit-light/FONTS.txt`.
+
 ## Play it on your computer
 From this folder run `python3 -m http.server 8000`, then open http://localhost:8000. Opening index.html straight from the file doesn't work in browsers.
 
