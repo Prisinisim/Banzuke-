@@ -1,6 +1,6 @@
-Banzuke, rebuilt test version, by Prisinisim.
+Banzuke, by Prisinisim.
 
-This page uses:
+This game uses:
 - three.js, under the MIT License below.
 - Human base models from ara3d-data, listed as CC0 (public domain).
 - The font Marcellus: Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI), with Reserved Font Name "Marcellus". Under the SIL Open Font License 1.1 below.
