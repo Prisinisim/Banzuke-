@@ -1,4 +1,4 @@
-Banzuke test duel, by Prisinisim.
+Banzuke, rebuilt test version, by Prisinisim.
 
 This page uses:
 - three.js, under the MIT License below.
