@@ -50,7 +50,11 @@ With a mouse, left click strikes, right click guards and middle click uses your 
 In story scenes and menus, use the arrow keys and Enter, a mouse click, or a tap. X, Esc or a right click goes back. M turns the sound off and on.
 
 ## Privacy
-Your saves stay on your device. The game has no account and sends nothing about you or how you play. The page is served by GitHub Pages, which sees the network address of your connection, like any website.
+Your saves stay on your device. The game has no account and never asks for your name or email.
+
+A new game asks once whether it may count your visits. If you say yes, it sends one line when you first play and one more the first time you come back on a later day: that it was Banzuke, whether you're new or coming back, how many days since your first game, and whether you're on an iPhone, an Android or a computer. The time it arrives is kept too. If you say no, it sends nothing. You can change your answer under Settings, Privacy.
+
+The page is served by GitHub Pages, which sees the network address of your connection, like any website. If you're counted, so does Supabase, which keeps the lines.
 
 ## Screenshots
 ![Story](screens/story.jpg)
