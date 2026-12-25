@@ -7,7 +7,7 @@ Every night in Hotaru Harbor a festival barge lights its lanterns, and spirit fi
 ## Play it
 https://prisinisim.github.io/Banzuke-/
 
-It runs in the browser on a computer, phone or tablet.
+It runs in the browser on a computer, phone or tablet. On a phone, choose Add to home screen on the title screen and Banzuke opens full screen from its own icon.
 
 ![Title](screens/title.jpg)
 
@@ -16,6 +16,8 @@ It runs in the browser on a computer, phone or tablet.
 - Fast duels won by reading your opponent, seen from behind your fighter. Watch how each blow winds up: guard at the last moment to turn it aside, step out of its way, or send Homura in to stop it. A red glint can't be guarded.
 - Fights leave marks. Cuts, torn sleeves and wet cloth stay for the whole bout, and armor cracks and falls away when a guard breaks.
 - The lanterns are your crowd. They flare when you fight well and go out one by one as you fall behind.
+- A new game opens in a duel that teaches the moves as you need them.
+- An arena for each league: a lantern ring on the water, a hall inside the barge and a snowy rooftop.
 - A season for each league: spring rain, autumn leaves and snow.
 - A story climb up the whole Lantern League: 24 ranked bouts across three leagues, then a title fight with the champion Ayame and her moth Beniga.
 - Story events with choices between bouts. Kind choices can backfire, shady ones can pay off, and the results often land many bouts later. There are 5 endings, and a branching story chart shows the paths you've found.
@@ -23,7 +25,8 @@ It runs in the browser on a computer, phone or tablet.
 - Moves from Kaji the scroll seller, items from Tobi's stall, and training drills with Botan. A drill ends on your first miss.
 - The Lantern Race: a harbor track you drive in a festival cart against Mochi.
 - 20 original songs and over 100 sound effects.
-- Saves in your browser as you go. Progress from the earlier version is brought over the first time you open this one in the same browser.
+- Faces that smile, frown, blink and look at whoever is speaking.
+- Saves in your browser as you go. A save code under Settings holds your whole game, so you can keep a copy or carry on on another device. Progress from the earlier version is brought over the first time you open this one in the same browser.
 - Chapters: once you've finished the game, jump back to any bout or chapter you've reached.
 
 ## Part Two: five follow-up stories
@@ -46,12 +49,15 @@ With a mouse, left click strikes, right click guards and middle click uses your 
 
 In story scenes and menus, use the arrow keys and Enter, a mouse click, or a tap. X, Esc or a right click goes back. M turns the sound off and on.
 
+## Privacy
+Your saves stay on your device. The game has no account and sends nothing about you or how you play. The page is served by GitHub Pages, which sees the network address of your connection, like any website.
+
 ## Screenshots
 ![Story](screens/story.jpg)
 ![Spring bout in the rain](screens/spring_bout.jpg)
-![Autumn bout](screens/autumn_bout.jpg)
+![Autumn bout inside the barge](screens/autumn_bout.jpg)
 ![Up close](screens/close_up.jpg)
-![Snow in the Grand League](screens/snow_bout.jpg)
+![Snow on the rooftop arena](screens/snow_bout.jpg)
 ![Lantern Race](screens/lantern_race.jpg)
 ![On a phone](screens/phone.jpg)
 
